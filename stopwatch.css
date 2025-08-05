@@ -1,0 +1,53 @@
+
+    /* *{
+    margin:0;
+    padding:0;
+} */
+
+body {
+            background-color: black;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        h1{
+            font-size: 100px;
+        }
+        .container {
+            position:absolute;
+            top:10px;
+            text-align: center;
+        }
+        .time-label {
+            font-size: 5rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+        button {
+            padding: 20px 30px;
+            margin: 5px;
+            font-size: 2rem;
+            cursor: pointer;
+        }
+        .stop {
+            background-color: red;
+            color: white;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        li {
+            margin: 20px 0;
+        }
+        hr {
+            border: 0;
+            height: 1px;
+            background: grey;
+            margin: 5px 0;
+        }
+
+ 
